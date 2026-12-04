@@ -158,13 +158,11 @@ Based on our statistical analysis:
 
 1.  Most influential factor: Tension Pin
 
-2.  Statistically significant factors: [INSERT RESULTS]
+2.  Statistically significant factors: Tension Pin and Projectile Type
 
-3.  Important interaction effects: [INSERT RESULTS]
+3.  Important interaction effects: All interactions are not significant, however, stop angle and projectile type's interaction is the lowest p value of 0.09204, even though it is greater then 0.05.
 
-4.  Recommended Statapult settings: [INSERT RESULTS]
-
-Our final recommendation is to use the experimental and targeting results to select settings that produce a consistent launch distance close to the assigned target.
+4.  Recommended Statapult settings: The recommended Statapult settings are high tension pin, low stop angle, and dimpled projectile. This gave us the closest distance to 70 in.
 
 ## 10. Project Presentation
 
