@@ -94,3 +94,36 @@ ggsave("output/figures/07_lm_anova_effects.png", p_effect,
 # Save model for diagnostics and targeting analysis.
 saveRDS(fit, "output/final_model.rds")
 
+#Plots 
+
+# Graph 1: Tension Level vs. Launch Distance
+boxplot(distance_in ~ tension_level,
+        data = data,
+        main = "Effect of Tension on Launch Distance",
+        xlab = "Tension Level",
+        ylab = "Launch Distance (inches)",
+        col = "lightblue")
+
+# Graph 2: Stop Angle vs. Launch Distance
+boxplot(distance_in ~ stop_angle_deg,
+        data = data,
+        main = "Effect of Stop Angle on Launch Distance",
+        xlab = "Stop Angle (degrees)",
+        ylab = "Launch Distance (inches)",
+        col = "lightgreen")
+
+# Graph 3: Projectile vs. Launch Distance
+boxplot(distance_in ~ projectile,
+        data = data,
+        main = "Effect of Projectile on Launch Distance",
+        xlab = "Projectile Type",
+        ylab = "Launch Distance (inches)",
+        col = "lightyellow")
+
+# Graph 4: Stop Level vs. Launch Distance
+boxplot(distance_in ~ stop_level,
+        data = data,
+        main = "Effect of Stop Level on Launch Distance",
+        xlab = "Stop Level",
+        ylab = "Launch Distance (inches)",
+        col = "lightpink")
